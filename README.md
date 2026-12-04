@@ -81,8 +81,8 @@ it will exist.)
 [Rust Quality Control status]: https://github.com/hashcatHitman/rust_project_template/actions/workflows/rust.yml/badge.svg
 [Rust Quality Control workflow]: https://github.com/hashcatHitman/rust_project_template/actions/workflows/rust.yml
 
-[CodeQL]: https://github.com/hashcatHitman/rust_project_template/actions/workflows/github-code-scanning/codeql/badge.svg
-[CodeQL workflow]: https://github.com/hashcatHitman/rust_project_template/actions/workflows/github-code-scanning/codeql
+[CodeQL]: https://github.com/hashcatHitman/rust_project_template/actions/workflows/codeql.yml/badge.svg
+[CodeQL workflow]: https://github.com/hashcatHitman/rust_project_template/actions/workflows/codeql.yml
 
 [Zizmor status]: https://github.com/hashcatHitman/rust_project_template/actions/workflows/zizmor.yml/badge.svg
 [Zizmor workflow]: https://github.com/hashcatHitman/rust_project_template/actions/workflows/zizmor.yml
