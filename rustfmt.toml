@@ -16,4 +16,6 @@ hex_literal_case = "Upper"
 normalize_comments = true
 normalize_doc_attributes = true
 format_code_in_doc_comments = true
-# float_literal_trailing_zero = "Always" # unreleased
+
+# Unstable; https://github.com/rust-lang/rustfmt/issues/6471
+# float_literal_trailing_zero = "Always"
