@@ -2,9 +2,6 @@
 #
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-[unstable]
-min-publish-age = true
-
 [resolver]
 incompatible-publish-age = "deny"
 
