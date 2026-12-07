@@ -16,6 +16,10 @@ updates:
     commit-message:
       prefix: ops
       include: scope
+    groups:
+      codeql:
+        patterns:
+          - "github/codeql-action/*"
 
   - package-ecosystem: cargo
     cooldown:
