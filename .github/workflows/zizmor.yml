@@ -22,6 +22,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
+  # renovate: datasource=crate depName=zizmor versioning=semver
   ZIZMOR_VERSION: 1.33.1
 
 defaults:
