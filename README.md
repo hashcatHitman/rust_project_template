@@ -72,24 +72,29 @@ We won't increase MSRV just because we can: we'll only do so when we have a
 reason. (We don't guarantee that you'll agree with our reasoning; only that
 it will exist.)
 
+<!-- Links Start -->
+<!---- Badges Start ---->
+<!------ unsafe forbidden badge ------>
 [unsafe forbidden]: https://img.shields.io/badge/unsafe-forbidden-success.svg
 [safety dance]: https://github.com/rust-secure-code/safety-dance/
-
+<!------ deps.rs badge ------>
 [dependency badge]: https://deps.rs/repo/github/hashcatHitman/rust_project_template/status.svg
 [deps.rs]: https://deps.rs/repo/github/hashcatHitman/rust_project_template
-
+<!------ rust ci badge ------>
 [Rust Quality Control status]: https://github.com/hashcatHitman/rust_project_template/actions/workflows/rust.yml/badge.svg
 [Rust Quality Control workflow]: https://github.com/hashcatHitman/rust_project_template/actions/workflows/rust.yml
-
+<!------ codeql badge ------>
 [CodeQL]: https://github.com/hashcatHitman/rust_project_template/actions/workflows/codeql.yml/badge.svg
 [CodeQL workflow]: https://github.com/hashcatHitman/rust_project_template/actions/workflows/codeql.yml
-
+<!------ zizmor badge ------>
 [Zizmor status]: https://github.com/hashcatHitman/rust_project_template/actions/workflows/zizmor.yml/badge.svg
 [Zizmor workflow]: https://github.com/hashcatHitman/rust_project_template/actions/workflows/zizmor.yml
-
+<!------ reuse badge ------>
 [REUSE status]: https://github.com/hashcatHitman/rust_project_template/actions/workflows/reuse.yml/badge.svg
-[REUSE workflow]:https://github.com/hashcatHitman/rust_project_template/actions/workflows/reuse.yml
-
+[REUSE workflow]: https://github.com/hashcatHitman/rust_project_template/actions/workflows/reuse.yml
+<!---- Badges End ---->
+<!---- Generic Links Start ---->
 [recommended Rust installation method]: https://www.rust-lang.org/tools/install
-
 [Git documentation]: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
+<!---- Generic Links End ---->
+<!-- Links End -->
