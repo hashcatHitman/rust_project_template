@@ -1,0 +1,46 @@
+// SPDX-FileCopyrightText: © 2026 hashcatHitman
+//
+// SPDX-License-Identifier: Apache-2.0 OR MIT
+
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:best-practices",
+    "customManagers:githubActionsVersions",
+    "mergeConfidence:all-badges",
+    ":rebaseStalePrs",
+    ":enableVulnerabilityAlerts"
+  ],
+  "addLabels": ["dependencies"],
+  "vulnerabilityAlerts": {
+    "addLabels": ["security"]
+  },
+  "prHourlyLimit": 0,
+  "commitBodyTable": true,
+  "commitMessageAction": "Bump",
+  "commitMessageLowerCase": "never",
+  "commitMessageTopic": "`{{depName}}`",
+  "minimumReleaseAge": "14 days",
+  "packageRules": [
+    {
+      "matchManagers": ["github-actions"],
+      // Something is forcing the top-level to not apply to GHA, but this works.
+      "commitMessageTopic": "`{{depName}}`",
+      "addLabels": ["github-actions"]
+    },
+    {
+      "matchManagers": ["cargo"],
+      // Something is forcing the top-level to not apply to GHA, but this works.
+      "commitMessageTopic": "`{{depName}}`",
+      "addLabels": ["rust"]
+    },
+    {
+      "matchDepTypes": ["devDependencies", "dev-dependencies", "dev"],
+      "semanticCommitScope": "deps-dev"
+    },
+    {
+      "matchFileNames": [".github/**"],
+      "semanticCommitType": "ci"
+    }
+  ]
+}
